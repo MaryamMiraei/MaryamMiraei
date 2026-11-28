@@ -45,53 +45,11 @@ I enjoy turning ideas into practical digital experiences and continuously improv
 
 ### Libraries & Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,prisma" />
+<img src="https://skillicons.dev/icons?i=git,github,figma," />
 
 **React Hook Form · TanStack Query · Zustand · i18next · Motion · ApexCharts · Axios · PWA**
 
-### Cloud & Database
-
-<img src="https://skillicons.dev/icons?i=cloudflare,sqlite" />
-
-**Cloudflare Workers · Cloudflare D1 · SQL**
-
 </div>
-
----
-
-## 🚀 Featured Projects
-
-### 1. QuickESM — Employee Management System
-
-A full-stack-oriented employee management application featuring authentication, role-based access, employee management, attendance tracking, and payroll functionality.
-
-**Tech:** Next.js · TypeScript · Tailwind CSS · Cloudflare Workers · Cloudflare D1 · SQL
-
-[View Repository](https://github.com/MaryamMiraei/Full-Stack-Employee-Management-System)
-
-### 2. Quick Resume
-
-A modern resume-building application designed to help users create professional resumes.
-
-**Tech:** React · TypeScript · Tailwind CSS
-
-[View Repository](https://github.com/MaryamMiraei/quick-resume)
-
-### 3. Grocery Delivery
-
-A responsive grocery delivery web application with a modern shopping experience.
-
-**Tech:** React · Tailwind CSS
-
-[Live Demo](https://grocery-delivery-gs.vercel.app/)
-
-### 4. Personal Portfolio
-
-My personal portfolio showcasing my skills, projects, and journey as a Frontend Developer.
-
-**Tech:** Next.js · TypeScript · Tailwind CSS · Motion · PWA
-
-[Visit Portfolio](https://maryammiraei.ir)
 
 ---
 
